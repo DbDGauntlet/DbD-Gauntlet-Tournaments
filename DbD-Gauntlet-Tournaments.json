@@ -1,6 +1,6 @@
 {
 	"Name": "Gauntlet",
-	"Version": 1794456338,
+	"Version": 1796364147,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "",
 	"Tiers": [
@@ -17,6 +17,7 @@
 				"7",
 				"300",
 				"258",
+				"324",
 				"13",
 				"14",
 				"16",
@@ -81,6 +82,7 @@
 				"320",
 				"99",
 				"102",
+				"325",
 				"275",
 				"105",
 				"263",
@@ -89,6 +91,7 @@
 				"305",
 				"290",
 				"287",
+				"326",
 				"126",
 				"304",
 				"128",
@@ -112,6 +115,7 @@
 				"163",
 				"165",
 				"244",
+				"321",
 				"166",
 				"169",
 				"170",
@@ -127,7 +131,9 @@
 				"186",
 				"265",
 				"190",
+				"322",
 				"256",
+				"323",
 				"195",
 				"196",
 				"151",
@@ -3874,6 +3880,57 @@
 		},
 		{
 			"Name": "The Judgment",
+			"KillerNotes": "",
+			"IsDisabled": true,
+			"Map": [
+				0
+			],
+			"BalanceTiers": [
+				0
+			],
+			"SurvivorBalanceTiers": [
+				0
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": []
+				},
+				"Med-Kit": {
+					"Addons": []
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": []
+				}
+			},
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
+		},
+		{
+			"Name": "The Terrifier",
 			"KillerNotes": "",
 			"IsDisabled": true,
 			"Map": [
