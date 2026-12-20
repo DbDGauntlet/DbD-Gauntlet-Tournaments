@@ -2844,11 +2844,11 @@
 			],
 			"BalanceTiers": [
 				0,
-				5
+				4
 			],
 			"SurvivorBalanceTiers": [
 				0,
-				5
+				4
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
